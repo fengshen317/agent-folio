@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>于晨阳 · Agent 应用开发工程师</title>
+  <meta name="description" content="于晨阳，Agent 应用开发工程师。齐齐哈尔工程学院数据科学与大数据技术本科，现于无锡专心智制科技有限公司担任 AI 应用工程师 / 数据治理工程师。">
+  <meta name="author" content="于晨阳">
+
+  <!--
+    - favicon
+    替换头像时不必改这里；这是文字图标。
+  -->
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    视觉骨架来自 codewithsadee/vcard-personal-portfolio（MIT）。
+    文案只使用简历中的事实。
+  -->
+
+  <main>
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <!--
+            替换真实照片：删掉 .monogram，改成
+            <img src="./assets/images/avatar.jpg" alt="于晨阳" width="150">
+          -->
+          <span class="monogram" role="img" aria-label="于晨阳">于</span>
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="于晨阳">于晨阳</h1>
+          <p class="title">Agent 应用开发工程师</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn type="button">
+          <span>联系方式</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">邮箱</p>
+              <a href="mailto:1428133920@qq.com" class="contact-link">1428133920@qq.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">电话</p>
+              <a href="tel:17513608317" class="contact-link">17513608317</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">所在地</p>
+              <address>江苏无锡</address>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="logo-github"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">GitHub</p>
+              <a href="https://github.com/fengshen317" class="contact-link" target="_blank" rel="noopener noreferrer">fengshen317</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="library-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">技术博客</p>
+              <a href="https://blog.csdn.net/ycy317" class="contact-link" target="_blank" rel="noopener noreferrer">CSDN</a>
+            </div>
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+          <li class="social-item">
+            <a href="https://github.com/fengshen317" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+          <li class="social-item">
+            <a href="https://blog.csdn.net/ycy317" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="技术博客 CSDN">
+              <ion-icon name="library-outline"></ion-icon>
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+    </aside>
+
+    <div class="main-content">
+
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link type="button">关于</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link type="button">简历</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link type="button">作品</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link type="button">联系</button>
+          </li>
+        </ul>
+      </nav>
+
+      <article class="about active" data-page="关于">
+
+        <header>
+          <h2 class="h2 article-title">关于我</h2>
+        </header>
+
+        <section class="about-text">
+          <p>我是于晨阳，Agent 应用开发工程师。</p>
+          <p>2021 年至 2025 年，我在齐齐哈尔工程学院就读，专业是数据科学与大数据技术，学历为本科。2024 年 6 月起，我在无锡专心智制科技有限公司担任 AI 应用工程师 / 数据治理工程师。</p>
+          <p>专业技能分为四类：LLM 应用开发、RAG 与知识工程、Python 后端、数据工程。</p>
+        </section>
+
+        <section class="service">
+
+          <h3 class="h3 service-title">我在做的事</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="hardware-chip-outline" aria-hidden="true"></ion-icon>
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">LLM 应用开发</h4>
+                <p class="service-item-text">开发 LLM 应用。</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="library-outline" aria-hidden="true"></ion-icon>
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">RAG 与知识工程</h4>
+                <p class="service-item-text">做 RAG 与知识工程。</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="code-slash-outline" aria-hidden="true"></ion-icon>
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Python 后端</h4>
+                <p class="service-item-text">做 Python 后端。</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <ion-icon name="analytics-outline" aria-hidden="true"></ion-icon>
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">数据工程</h4>
+                <p class="service-item-text">做数据工程。</p>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+      <article class="resume" data-page="简历">
+
+        <header>
+          <h2 class="h2 article-title">简历</h2>
+        </header>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3">教育经历</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">齐齐哈尔工程学院</h4>
+              <span>2021–2025</span>
+              <p class="timeline-text">数据科学与大数据技术，本科。</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+            <h3 class="h3">工作经历</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">无锡专心智制科技有限公司</h4>
+              <span>2024.06–至今</span>
+              <p class="timeline-text">AI 应用工程师 / 数据治理工程师。</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="skill">
+          <h3 class="h3 skills-title">专业技能</h3>
+          <ul class="skill-groups">
+            <li class="skill-group">
+              <h4 class="h4">LLM 应用开发</h4>
+            </li>
+            <li class="skill-group">
+              <h4 class="h4">RAG 与知识工程</h4>
+            </li>
+            <li class="skill-group">
+              <h4 class="h4">Python 后端</h4>
+            </li>
+            <li class="skill-group">
+              <h4 class="h4">数据工程</h4>
+            </li>
+          </ul>
+        </section>
+
+      </article>
+
+      <article class="portfolio" data-page="作品">
+
+        <header>
+          <h2 class="h2 article-title">作品</h2>
+        </header>
+
+        <p class="section-lead">以下三份都是企业内部项目，没有公开网址，也没有对外截图。</p>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+            <li class="filter-item">
+              <button class="active" data-filter-btn data-filter="全部" type="button">全部</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn data-filter="工业 AI" type="button">工业 AI</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn data-filter="智能问数" type="button">智能问数</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn data-filter="数据平台" type="button">数据平台</button>
+            </li>
+          </ul>
+
+          <div class="filter-select-box">
+            <button class="filter-select" data-select type="button">
+              <div class="select-value" data-selecct-value>全部</div>
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+            </button>
+
+            <ul class="select-list">
+              <li class="select-item">
+                <button data-select-item data-filter="全部" type="button">全部</button>
+              </li>
+              <li class="select-item">
+                <button data-select-item data-filter="工业 AI" type="button">工业 AI</button>
+              </li>
+              <li class="select-item">
+                <button data-select-item data-filter="智能问数" type="button">智能问数</button>
+              </li>
+              <li class="select-item">
+                <button data-select-item data-filter="数据平台" type="button">数据平台</button>
+              </li>
+            </ul>
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item active" data-filter-item data-category="工业 AI">
+              <div class="project-card">
+                <div class="project-img project-abstract" data-tone="report" aria-hidden="true">
+                  <span class="project-mark">报告</span>
+                  <span class="project-mark-sub">工业 AI</span>
+                </div>
+                <h3 class="project-title">超威集团工业 AI 报告与知识库平台</h3>
+                <p class="project-category">工业 AI</p>
+                <dl class="project-facts">
+                  <div>
+                    <dt>客户</dt>
+                    <dd>超威集团</dd>
+                  </div>
+                </dl>
+              </div>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="智能问数">
+              <div class="project-card">
+                <div class="project-img project-abstract" data-tone="query" aria-hidden="true">
+                  <span class="project-mark">问数</span>
+                  <span class="project-mark-sub">智能问数</span>
+                </div>
+                <h3 class="project-title">中集圣达因订单问数与准时交付分析</h3>
+                <p class="project-category">智能问数</p>
+                <dl class="project-facts">
+                  <div>
+                    <dt>客户</dt>
+                    <dd>中集圣达因</dd>
+                  </div>
+                </dl>
+              </div>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="数据平台">
+              <div class="project-card">
+                <div class="project-img project-abstract" data-tone="warehouse" aria-hidden="true">
+                  <span class="project-mark">数仓</span>
+                  <span class="project-mark-sub">数据平台</span>
+                </div>
+                <h3 class="project-title">精工集团数仓与报表建设</h3>
+                <p class="project-category">数据平台</p>
+                <dl class="project-facts">
+                  <div>
+                    <dt>客户</dt>
+                    <dd>精工集团</dd>
+                  </div>
+                </dl>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+      <article class="contact" data-page="联系">
+
+        <header>
+          <h2 class="h2 article-title">联系</h2>
+        </header>
+
+        <p class="section-lead">邮件、电话、GitHub 和技术博客都可以直接打开。</p>
+
+        <ul class="service-list contact-channels">
+
+          <li class="service-item">
+            <div class="service-icon-box">
+              <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+            </div>
+            <div class="service-content-box">
+              <h4 class="h4 service-item-title">邮箱</h4>
+              <p class="service-item-text">
+                <a href="mailto:1428133920@qq.com">1428133920@qq.com</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="service-item">
+            <div class="service-icon-box">
+              <ion-icon name="phone-portrait-outline" aria-hidden="true"></ion-icon>
+            </div>
+            <div class="service-content-box">
+              <h4 class="h4 service-item-title">电话</h4>
+              <p class="service-item-text">
+                <a href="tel:17513608317">17513608317</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="service-item">
+            <div class="service-icon-box">
+              <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
+            </div>
+            <div class="service-content-box">
+              <h4 class="h4 service-item-title">GitHub</h4>
+              <p class="service-item-text">
+                <a href="https://github.com/fengshen317" target="_blank" rel="noopener noreferrer">github.com/fengshen317</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="service-item">
+            <div class="service-icon-box">
+              <ion-icon name="library-outline" aria-hidden="true"></ion-icon>
+            </div>
+            <div class="service-content-box">
+              <h4 class="h4 service-item-title">技术博客</h4>
+              <p class="service-item-text">
+                <a href="https://blog.csdn.net/ycy317" target="_blank" rel="noopener noreferrer">CSDN · blog.csdn.net/ycy317</a>
+              </p>
+            </div>
+          </li>
+
+        </ul>
+
+      </article>
+
+    </div>
+
+  </main>
+
+  <script src="./assets/js/script.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
